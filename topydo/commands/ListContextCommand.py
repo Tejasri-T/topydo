@@ -33,7 +33,7 @@ class ListContextCommand(Command):
             self.out(context)
 
     def usage(self):
-        return """Synopsis: lscon"""
+        return """Synopsis: listcon (lscon)"""
 
     def help(self):
         return """Lists all contexts in the todo list."""
