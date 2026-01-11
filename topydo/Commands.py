@@ -35,6 +35,8 @@ SUBCOMMAND_MAP = {
     'exit': 'ExitCommand',  # used for the prompt
     'ls': 'ListCommand',
     'lscon': 'ListContextCommand',
+    'listcon':'ListContextCommand',
+    'listprojects':'ListProjectCommand',
     'lsprj': 'ListProjectCommand',
     'mod': 'ModifyCommand',
     'modify': 'ModifyCommand',
